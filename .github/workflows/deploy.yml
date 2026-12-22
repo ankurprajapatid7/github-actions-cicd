@@ -19,7 +19,6 @@ jobs:
         run: |
           test -f Index.html
           echo "Testing successful!"
-          exit 1
 
   deploy:
     runs-on: ubuntu-latest
