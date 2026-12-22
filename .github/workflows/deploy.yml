@@ -1,0 +1,21 @@
+
+name: My First CI CD Pipeline
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Test Website
+        run: |
+          test -f index.html
+          echo "Website test successful!"
+          
