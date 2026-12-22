@@ -16,6 +16,6 @@ jobs:
 
       - name: Test Website
         run: |
-          test -f index.html
+          test -f Index.html
           echo "Website test successful!"
           
